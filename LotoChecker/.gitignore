@@ -1,0 +1,14 @@
+# 絶対に無視すべきUnityの自動生成フォルダ
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Visual Studioの自動生成ファイル
+.vs/
+*.csproj
+*.sln
+*.user
